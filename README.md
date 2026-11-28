@@ -1,2 +1,5 @@
 # link-utils
-Lightweight AWS utilities and helpers (link-utils)
+
+Lightweight `AWS` utilities maintained by @ro5silynx.
+
+- Focus: Building real-time collaboration tools and WebSocket backends.
